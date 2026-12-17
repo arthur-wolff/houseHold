@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  padding: 16px;
+  gap: 16px;
+}
+
+.shopping-list {
+  list-style-type: none;
+  padding: 10px;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.add-item {
+  display: flex;
+}
+
+.add-item input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+}
