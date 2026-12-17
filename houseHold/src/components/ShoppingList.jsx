@@ -1,4 +1,4 @@
-function ShoppingItem() {
+function ShoppingList() {
   return (
     <ul className="shopping-list">
       <li>Nome do item</li>
@@ -11,4 +11,4 @@ function ShoppingItem() {
   );
 }
 
-export default ShoppingItem;
+export default ShoppingList;

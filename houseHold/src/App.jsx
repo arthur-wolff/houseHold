@@ -1,6 +1,6 @@
 import BottomNav from "./components/BottomNav";
 import AddItemBar from "./components/AddItemBar";
-import ShoppingItem from "./components/ShoppingItem";
+import ShoppingItem from "./components/ShoppingList";
 import "./App.css";
 
 function App() {
