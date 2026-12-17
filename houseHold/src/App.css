@@ -27,6 +27,7 @@ h1 {
   min-height: 0;
   border: 1px solid #ccc;
   border-radius: 10px;
+  text-align: left;
 }
 
 .add-item {
@@ -43,4 +44,16 @@ h1 {
 .bottom-nav {
   display: flex;
   justify-content: space-around;
+}
+
+.shopping-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+.shopping-item-name {
+  text-align: left;
 }
